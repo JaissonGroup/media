@@ -73,7 +73,71 @@
 
 <img width="1024" height="1024" alt="Gemini_Generated_Image_1u9zne1u9zne1u9z" src="https://github.com/user-attachments/assets/798b82ad-5608-46e9-ae30-3af98aac4322" />
 
+<img width="1024" height="1024" alt="Gemini_Generated_Image_umlwtqumlwtqumlw" src="https://github.com/user-attachments/assets/39b4278e-785a-4d9d-ad21-f9577f89dbf0" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_lxll9xlxll9xlxll" src="https://github.com/user-attachments/assets/f6b4e3d5-ffc3-48dd-882f-8c1d18c8d510" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_qpyv9iqpyv9iqpyv" src="https://github.com/user-attachments/assets/543e88f2-51b0-4224-b32b-e697b8495f5b" />
+
+<img width="500" height="500" alt="image (50) (2)" src="https://github.com/user-attachments/assets/196115f9-60e7-467e-8e59-f4eddaef8564" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_pfheb6pfheb6pfhe" src="https://github.com/user-attachments/assets/adc3abb2-b81f-48c9-b221-40a28d094dd7" />
+
+<img width="320" height="195" alt="aa4 (1) (1) (1)" src="https://github.com/user-attachments/assets/a48c8927-4cbc-42e6-9f3c-8bf6a44a8b5a" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_x7l05ax7l05ax7l0" src="https://github.com/user-attachments/assets/d87c4763-5b76-4dc3-b1d9-54dbef761953" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_adtx9vadtx9vadtx" src="https://github.com/user-attachments/assets/d3a2293c-b6cf-42de-9929-3a08b474acaa" />
+
+<img width="1024" height="748" alt="Gemini_Generated_Image_ossragossragossr (1)" src="https://github.com/user-attachments/assets/82aaa7ff-1999-49bd-b569-4ec6c0bcb2e6" />
+
+<img width="666" height="815" alt="Screenshot_1293" src="https://github.com/user-attachments/assets/43131109-60dd-4732-99f5-b395d4bfe2f7" />
+
+<img width="667" height="812" alt="Screenshot_1292" src="https://github.com/user-attachments/assets/d87b9c4c-9aec-470a-b292-12c4b8348216" />
+
+<img width="677" height="894" alt="Screenshot_1291 (1)" src="https://github.com/user-attachments/assets/18a4e5ff-0cac-4811-8a30-87494e6a52ee" />
 
 
+<img width="742" height="611" alt="Screenshot_1290" src="https://github.com/user-attachments/assets/8c86dd4e-e3ce-4011-bbb9-53b66874e68b" />
 
+<img width="458" height="786" alt="Screenshot_1289" src="https://github.com/user-attachments/assets/b647b6eb-7545-4846-9033-39dff4e0e59a" />
 
+<img width="985" height="462" alt="Adobe Express - file (30)" src="https://github.com/user-attachments/assets/feddc6a3-21bc-4afd-86a2-a3c74989fdd1" />
+
+<img width="1100" height="548" alt="Adobe Express - file (29)" src="https://github.com/user-attachments/assets/0946aeac-2f65-4292-9929-4be1cd05899d" />
+
+<img width="1100" height="548" alt="image (61)" src="https://github.com/user-attachments/assets/bbc1ac43-cb0c-44a6-a230-5fbfac5512e8" />
+
+<img width="985" height="462" alt="Maersk_Virginia" src="https://github.com/user-attachments/assets/5d8f5756-ed1d-4070-a738-e7870c65c287" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_w560p6w560p6w560" src="https://github.com/user-attachments/assets/7aae8e92-f9a9-43df-a424-b3ff20e25353" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_w36uj0w36uj0w36u" src="https://github.com/user-attachments/assets/f8c23c5c-c645-4ac8-879d-a6f9334bf04b" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_xrvlmbxrvlmbxrvl" src="https://github.com/user-attachments/assets/e8614909-c8ce-4146-914d-a4356516d911" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_h16z16h16z16h16z" src="https://github.com/user-attachments/assets/3029875b-ce15-4cb1-b7f2-de5cb0f07908" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_5xdmnh5xdmnh5xdm" src="https://github.com/user-attachments/assets/9877acaa-db0f-4a98-99b8-be870350b38c" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_sshbs7sshbs7sshb" src="https://github.com/user-attachments/assets/20c50c96-6204-4b61-b92a-7e9da4a1737e" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_9iuog39iuog39iuo" src="https://github.com/user-attachments/assets/b7c2a051-8c2f-413c-a154-26430020a5a2" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_t3h8o5t3h8o5t3h8" src="https://github.com/user-attachments/assets/e1d0f38f-6d28-4990-9e37-3dabc5c079f0" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_49aslc49aslc49as" src="https://github.com/user-attachments/assets/951983b6-b8b7-44af-88ca-bbab13e41b8e" />
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_tjz8chtjz8chtjz8" src="https://github.com/user-attachments/assets/549dce2e-1135-4c46-8210-cd4cde51ff23" />
+
+<img width="1024" height="1024" alt="reefer" src="https://github.com/user-attachments/assets/17734666-a7e8-4cf3-acda-cbafd02632f3" />
+
+<img width="1024" height="1024" alt="dry40" src="https://github.com/user-attachments/assets/039209ed-5cb1-486c-a982-10cca35cf5c6" />
+
+<img width="1024" height="1024" alt="dry20" src="https://github.com/user-attachments/assets/600bf13d-7f83-4fd1-9777-2e023a4f6327" />
+
+<img width="559" height="543" alt="jaisson-logistics-logo-transp" src="https://github.com/user-attachments/assets/c6fe3ac6-6bfb-488a-92ba-5b605e12acd4" />
+
+<img width="732" height="157" alt="jaisson-logistics-text" src="https://github.com/user-attachments/assets/b64a651d-a3b9-4a76-a965-f0258d71793d" />
+
+<img width="732" height="157" alt="jaisson-logistics-text-transp" src="https://github.com/user-attachments/assets/8b466c50-e79f-4014-b346-175cf43599cd" />
